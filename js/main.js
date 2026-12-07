@@ -41,12 +41,12 @@ const PROJECTS = [
   thumb:"assets/posters/akoya-3.jpg", pos:"center 20%", portrait:true, count:"01:24", book:"Promotions"
  },
  {
-  title:"Yeketelal · Short Film (Part 1)",
+  title:"Short Films",
   cat:"narrative", g:"film",
   kicker:"Short Film · 03:13",
   desc:"Campus suspense short film featuring ensemble dialogue, dynamic framing and on-camera performance.",
   tags:["Narrative","Acting"],
-  video:encodeURI("Videos/Short films/Img 8953.mp4"),
+  video:encodeURI("assets/Videos/Short films/Img 8953.mp4"),
   thumb:"assets/posters/short-1.jpg", pos:"center 18%", portrait:true, count:"03:13", book:"Short film"
  },
  {
