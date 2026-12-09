@@ -365,6 +365,8 @@ dialog[open]{animation:rise .35s}
 .screen .yt-fallback small{color:#c6d6df;font-size:.86rem}
 .dswitch{display:flex;flex-wrap:wrap;gap:8px;padding:12px 20px;border-top:1px solid var(--line);background:rgba(5,9,14,.45)}
 .dswitch button{border:1px solid var(--line);background:rgba(255,255,255,.04);color:#c3d4dd;border-radius:99px;padding:7px 14px;font-size:.78rem;font-weight:600;cursor:pointer;transition:.2s}
+.dswitch button.frame-icon{display:inline-grid;place-items:center;width:38px;height:38px;padding:0}
+.dswitch button.frame-icon .i{width:16px;height:16px}
 .dswitch button:hover{border-color:rgba(217,142,92,.6)}
 .dswitch button[aria-pressed=true]{background:var(--skin);border-color:var(--skin);color:#160b05}
 .dbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 20px}
